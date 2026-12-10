@@ -1,0 +1,7 @@
+The attached 25-page Limitless history PDF has been fully extracted and visually verified.
+
+The Limitless-G project itself is blocked at ChatGPT’s sign-in page in the Cloud Browser. Please sign in there yourself, then reply:
+
+`Continue`
+
+Do not send credentials or verification codes in chat. Once signed in, I will inspect every project thread, reconcile all Limitless decisions chronologically, identify contradictions and drift, and produce the single combined final system for your approval.
